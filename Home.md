@@ -3,8 +3,8 @@ Here we will add new Tutorials and Documentation to have a central point one can
 when there is a question about how to install certain tools or how things are done, that are specific to this project.
 
 ### Current articles in correct order  
-[The Google code style](https://github.com/claassenlab/cellpose/wiki/The-Google-code-style)  
-[Formatting with yapf](https://github.com/claassenlab/cellpose/wiki/Formatting-with-yapf)  
+1. [The Google code style](https://github.com/claassenlab/cellpose/wiki/The-Google-code-style)  
+2. [Formatting with yapf](https://github.com/claassenlab/cellpose/wiki/Formatting-with-yapf)  
 
 ### Upcoming articles
 Testing  
