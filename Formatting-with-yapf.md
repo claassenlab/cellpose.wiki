@@ -22,3 +22,7 @@ It will print out what files were formatted, these need to be added to the commi
 `git add ...` you can also look up what files where changed,  
 by typing `git status` that will show you the changed files typically in red.  
 Just add them to the commit and try to commit again.
+
+## Documentation
+
+Here you will find the documentation of [yapf](https://github.com/google/yapf) and [pre-commit](https://pre-commit.com/).
