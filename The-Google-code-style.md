@@ -17,7 +17,8 @@ That brings us to the next topic, since the google style is quite uncommon there
 
 ### Formatting
 We use the yapf formatter in a pre-commit hook to automatically enforce the style on a local level.  
-[Tutorial]()
+[Wiki article](https://github.com/claassenlab/cellpose/wiki/Formatting-with-yapf)
 
 ### Linting
-We use pylint with the config [file](https://google.github.io/styleguide/pylintrc) supplied by google
+We use pylint with the config [file](https://google.github.io/styleguide/pylintrc) supplied by google.  
+Wiki article coming up...
