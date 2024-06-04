@@ -10,7 +10,7 @@ page
 
 
 ## Why we switched  
-I communicated at the beginning of the project that we will use PEP8 and automatic enforcement via Black or Darker, sadly after I used many hours setting up the project and linters I got a message from the original programmers of the Project that they are using the google style and use yapf for formatting. That was a mistake on my side since I didn't see the common config files and assumed since it was not adhereing to the to date standard in python PEP8 that they did not adhere to any style at all, and since the google style is so uncommon that I never saw it in any project I couldn't recognize it while reading the code.  
+I communicated at the beginning of the project that we will use PEP8 and automatic enforcement via Black or Darker, sadly after I used many hours setting up the project and linters I got a message from the original programmers of the Project that they are using the google style and use yapf for formatting. That was a mistake on my side since I didn't see the common config files and assumed since it was not adhering to the to date standard in python PEP8 that they did not adhere to any style at all, and since the google style is so uncommon that I never saw it in any project I couldn't recognize it while reading the code.  
   
 ## Tooling
 That brings us to the next topic, since the google style is quite uncommon there is very little tooling that supports linting and formatting code that adheres to the style.
