@@ -4,7 +4,7 @@ If you feel too lazy to google it today.
 [PyQT](https://www.riverbankcomputing.com/software/pyqt/) (the one we are actually using)  
 
 ## Tools
-[pytest](https://docs.pytest.org/en/8.2.x/) Our testing framework.  
-[pylint](https://docs.pylint.org/) Our Linter.  
-[pre-commit](https://pre-commit.com/) Our pre commit hook.  
-[yapf](https://github.com/google/yapf) Our code formatter.  
+Our testing framework: [pytest](https://docs.pytest.org/en/8.2.x/)  
+Our Linter: [pylint](https://docs.pylint.org/)  
+Our pre commit hook framework: [pre-commit](https://pre-commit.com/)  
+Our code formatter: [yapf](https://github.com/google/yapf)  
