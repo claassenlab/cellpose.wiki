@@ -2,8 +2,11 @@
 Here we will add new Tutorials and Documentation to have a central point one can turn to  
 when there is a question about how to install certain tools or how things are done, that are specific to this project.
 
+### Current articles in correct order  
+[Style](https://github.com/claassenlab/cellpose/wiki/The-Google-code-style)  
+[Formatting](https://github.com/claassenlab/cellpose/wiki/Formatting-with-yapf)  
 
-### Upcoming tutorials
+### Upcoming articles
 Testing  
 Linting  
 Documentation  
