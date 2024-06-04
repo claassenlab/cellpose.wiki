@@ -1,3 +1,3 @@
 # Articles in Correct order  
-[Style](https://github.com/claassenlab/cellpose/wiki/The-Google-code-style)  
-[Formatting](https://github.com/claassenlab/cellpose/wiki/Formatting-with-yapf)  
+[The Google code style](https://github.com/claassenlab/cellpose/wiki/The-Google-code-style)  
+[Formatting with yapf](https://github.com/claassenlab/cellpose/wiki/Formatting-with-yapf)  
