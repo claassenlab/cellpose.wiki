@@ -16,8 +16,11 @@ I communicated at the beginning of the project that we will use PEP8 and automat
 That brings us to the next topic, since the google style is quite uncommon there is very little tooling that supports linting and formatting code that adheres to the style.
 
 ### Formatting
-We use the yapf formatter in a pre-commit hook to automatically enforce the style on a local level.  
-[Wiki article](https://github.com/claassenlab/cellpose/wiki/Formatting-with-yapf)
+We use the yapf formatter in a "pre-commit hook" to automatically enforce the style on a local level.  
+[Wiki article](https://github.com/claassenlab/cellpose/wiki/Formatting-with-yapf)  
+  
+#### pre-commit hook
+A pre-commit hook is a small automation that runs before you commit something.
 
 ### Linting
 We use pylint with the config [file](https://google.github.io/styleguide/pylintrc) supplied by google.  
