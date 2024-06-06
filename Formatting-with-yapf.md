@@ -24,17 +24,15 @@ I added the tools to the project dependencies, and added a new flag `dev` so you
 
 ## Usage
 
-Everything should be set up and working now, you should be able to test the new pre-commit hook with:  
-`pre-commit`  
-you can run the command always if you want to run the pre-commit workflow without trying to commit anything.  
+Everything should be set up now.
 
-Now every time you commit something with `git commit -m "..."` the workflow will run to format your files.  
-That leads it to **FAIL!** that is expected and correct.  
-  
-It will print out what files were formatted, these need to be added to the commit again with  
-`git add ...` you can also look up what files where changed,  
-by typing `git status` that will show you the changed files typically in red.  
-Just add them to the commit and try to commit again.
+Now every time you **commit** something the workflow will run to format your files.  
+If it **FAILS** it just means it formatted your files, just **add** it's changes to your commit and try again.  
+
+If you want to test whether the pre-commit hook works or wan't to run it without committing something you can:  
+**add** all files you want to format to git (git add FILES-TO-FORMAT) and then run:
+`pre-commit`  
+This will just run the automation of the pre-commit hook, so don't worry this will not commit anything.
 
 ## Documentation
 
