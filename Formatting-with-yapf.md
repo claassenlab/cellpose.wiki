@@ -29,8 +29,8 @@ Everything should be set up now.
 Now every time you **commit** something the workflow will run to format your files.  
 If it **FAILS** it just means it formatted your files, just **add** it's changes to your commit and try again.  
 
-If you want to test whether the pre-commit hook works or wan't to run it without committing something you can:  
-**add** all files you want to format to git (git add FILES-TO-FORMAT) and then run:
+If you want to test whether the pre-commit hook works or want to run the automation without committing something you can:  
+**add** all files you want to format to git and then run:
 `pre-commit`  
 This will just run the automation of the pre-commit hook, so don't worry this will not commit anything.
 
