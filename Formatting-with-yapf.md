@@ -2,7 +2,7 @@ To adhere to one common style we want to use yapf to automatically format our co
   
 We are using pre-commit for the automation and yapf-diff for the formatting, the diff is used since we only want to format lines that were changed since the last commit i.e. lines you changed.  
 
-#### pre-commit hook
+## pre-commit hook
 A pre-commit hook is a small automation that always runs when you try to commit something. It stops the git commit command and runs a little script, in our case we run the code formatter. If all checks pass the commit is successful otherwise you can't commit.  
   
 That means if the code formatter finds that the code you are trying to commit isn't in the correct style it will not allow you to commit it to our repo. Instead it will change your code and you will have to add its changes to your commit otherwise it will try to stop you from committing unformatted code and send an assasin after you.
