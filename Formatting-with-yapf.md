@@ -18,7 +18,8 @@ best copy the commands provided directly to the command line.
  
 1. windows/linux (bash): `pip install cellpose[dev]` **|** mac (zsh): `pip install 'cellpose[dev]'` **|** This installs the dependencies of the **'dev'** profile, it combines/includes all profiles we need for development, like the **'gui'** and **'test'** profiles so we don't need to install them individually.  
 1. `pre-commit install` **|** now "pre-commit installed at .git/hooks/pre-commit" should be printed to the console.  
-This enables the automatic formatting which means everything is set up now and you can start using the formatter.
+  
+This enables the automation which means everything is set up now and you can start using it.
 
 
 ## Usage
