@@ -2,12 +2,21 @@ To adhere to one common style we want to use yapf to automatically format our co
   
 We are using pre-commit for the automation and yapf-diff for the formatting, the diff is used since we only want to format lines that were changed since the last commit i.e. lines you changed.  
 
+#### 
+
 ## Installation
 
-I added the tools to the project dependencies, and added a new flag `dev` so you can just install everything we need for the future developement of the project with pip install cellpose[dev] but when cellpose is already installed it will not recognize it so you need to:
-1. `pip install -e .`
-2. `pip install cellpose[dev]` now all tools should be installed and we can enable the pre-commit hook by:
-3. `pre-commit install` now `pre-commit installed at .git\hooks\pre-commit` should be printed to the console.
+to install our new automation follow the steps one by one, 
+best copy the commands provided directly to the command line.
+
+1. go into the folder containing cellpose and open a teminal
+1. `git checkout main` - checkout the main branch   
+1. `pip install -e .` - **WITH DOT (`.`) AT THE END** installs the new dependency profiles (this will uninstall and reinstall cellpose)  
+ 
+1. windows/linux (bash): `pip install cellpose[dev]` **|** mac (zsh): `pip install 'cellpose[dev]'` **|** This installs the dependencies of the **'dev'** profile, it includes all profiles we need for developement, like the **'gui'** and **'test'** profiles so we don't need to install them individually.
+1. `pre-commit install` now `pre-commit installed at .git/hooks/pre-commit` should be printed to the console.
+
+I added the tools to the project dependencies, and added a new flag `dev` so you can just install everything we need for the future developement of the project with pip install cellpose[dev] so if you have new dependencies add them to the setup.py and check whether it is in the correct array
 
 ## Usage
 
