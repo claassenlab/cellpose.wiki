@@ -20,7 +20,6 @@ best copy the commands provided directly to the command line.
 1. `pre-commit install` **|** now "pre-commit installed at .git/hooks/pre-commit" should be printed to the console.  
 This enables the automatic formatting which means everything is set up now and you can start using the formatter.
 
-I added the tools to the project dependencies, and added a new flag `dev` so you can just install everything we need for the future developement of the project with pip install cellpose[dev] so if you have new dependencies add them to the setup.py and check whether it is in the correct array
 
 ## Usage
 
