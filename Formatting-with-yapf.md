@@ -7,7 +7,7 @@ We are using pre-commit for the automation and yapf-diff for the formatting, the
 I added the tools to the project dependencies, and added a new flag `dev` so you can just install everything we need for the future developement of the project with pip install cellpose[dev] but when cellpose is already installed it will not recognize it so you need to:
 1. `pip install -e .`
 2. `pip install cellpose[dev]` now all tools should be installed and we can enable the pre-commit hook by:
-3. `pre-commit install`
+3. `pre-commit install` now `pre-commit installed at .git\hooks\pre-commit` should be printed to the console.
 
 ## Usage
 
