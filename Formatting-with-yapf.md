@@ -2,6 +2,7 @@ To adhere to one common style we want to use yapf to automatically format our co
   
 We are using pre-commit for the automation and yapf-diff for the formatting, the diff is used since we only want to format lines that were changed since the last commit i.e. lines you changed.  
 
+
 ## pre-commit hook
 A pre-commit hook is a small automation that always runs when you try to commit something. It stops the git commit command and runs a little script, in our case we run the code formatter. If all checks pass the commit is successful otherwise you can't commit.  
   
@@ -27,13 +28,49 @@ This enables the automation which means everything is set up now and you can sta
 Everything should be set up now.
 
 Now every time you **commit** something the workflow will run to format your files.  
-If it **FAILS** it just means it formatted your files, just **add** it's changes to your commit and try again.  
-
-If you want to test whether the pre-commit hook works or want to run the automation without committing something you can:  
-1. **add** all files you want to format to git and then run:
-1. `pre-commit`  
   
-This will just run the automation of the pre-commit hook, so don't worry this will not commit anything.
+But now you can only commit something if you have the cellpose conda environment activated `conda activate cellpose`  
+### Command line
+
+After you try to commit something with `git commit -m "Commit-message"`, it should look something like this:  
+  
+![image](https://github.com/claassenlab/cellpose/assets/106752041/866757bf-f3c5-41ae-882a-730cab9fe6e4)
+  
+This is exactly how it should work, it stops you from committing non-formatted code.  
+  
+    
+Now you can just add the formatted files back to the commit and it will work.
+  
+![image](https://github.com/claassenlab/cellpose/assets/106752041/b6f30e71-746a-4115-935d-c64d0c17b695)
+  
+  
+### Pycharm
+
+In Pycharm go to the commit tab on the left and add all files you want to commit, add a commit message and click commit  
+![image](https://github.com/claassenlab/cellpose/assets/106752041/450342ae-e976-435e-906d-a4c9257de2b6)  
+  
+The failure message will be printed on the bottom left:  
+![image](https://github.com/claassenlab/cellpose/assets/106752041/6d38b2f9-125f-4dbd-88e1-ffca87cc8519)  
+If you click on it it will show you the same error message as you can see in the command line part:  
+![image](https://github.com/claassenlab/cellpose/assets/106752041/5879980c-37c3-4bc5-84b0-57842f1f0b7e)
+  
+Now just click commit again and it should work.
+
+### Running the formatting without committing something 
+If you want to test whether the pre-commit hook works or want to run the formatter while working on code etc. you can:  
+1. **add** all files you want to format to git and then run:
+1. `pre-commit` in the terminal  
+  
+This will just run the automation of the pre-commit hook, so don't worry this will not commit anything.  
+
+## Troubleshooting  
+If it fails it can be just the normal formatting working as expected, see [Usage]
+  
+I will expand the following section as errors are reported to me:
+Until now there was only one error.
+
+* If you don't have the conda cellpose environment activated in the terminal or pycharm you are trying to commit from it will fail (error message coming soon) as the formatter needs the python packages of cellpose.
+
 
 ## Documentation
 
