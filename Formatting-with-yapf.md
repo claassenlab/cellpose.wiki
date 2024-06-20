@@ -14,7 +14,7 @@ to install our new automation follow the steps one by one,
 best copy the commands provided directly to the command line.
 
 1. go into the folder containing cellpose and open a terminal
-1. conda activate cellpose - activate the cellpose env 
+1. `conda activate cellpose` - activate the cellpose env 
 1. `git checkout main` - checkout the main branch   
 1. `pip install -e .` - **WITH DOT (`.`) AT THE END** installs the new dependency profiles (this will uninstall and reinstall cellpose)  
  
